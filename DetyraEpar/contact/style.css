@@ -1,0 +1,460 @@
+@import url("../general.css");
+@import url("../style.css");
+
+
+
+/* ==========================================
+   1. CONTACT PAGE
+========================================== */
+
+.contact-page {
+    min-height: calc(100vh - var(--navbar-height));
+    background-color: var(--background-color);
+}
+
+.contact-section {
+    padding: var(--spacing-16) 0 var(--spacing-20);
+}
+
+
+/* ==========================================
+   2. ACTIVE NAVIGATION LINK
+========================================== */
+
+.nav-links li a.active-link {
+    color: var(--primary-color);
+    font-weight: var(--font-semibold);
+}
+
+
+/* ==========================================
+   3. PAGE HEADING
+========================================== */
+
+.contact-heading {
+    max-width: 750px;
+
+    margin: 0 auto var(--spacing-12);
+
+    text-align: center;
+}
+
+.section-label {
+    display: inline-block;
+
+    margin-bottom: var(--spacing-4);
+
+    color: var(--primary-color);
+
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-bold);
+
+    letter-spacing: var(--letter-spacing-widest);
+    text-transform: uppercase;
+}
+
+.contact-heading h1 {
+    margin-bottom: var(--spacing-4);
+}
+
+.contact-heading p {
+    max-width: 600px;
+    margin: 0 auto;
+
+    font-size: var(--font-size-md);
+    color: var(--text-secondary);
+}
+
+
+/* ==========================================
+   4. CONTACT GRID
+========================================== */
+
+.contact-grid {
+    display: grid;
+
+    grid-template-columns: 1fr 1.6fr;
+
+    gap: var(--spacing-6);
+
+    align-items: stretch;
+}
+
+
+/* ==========================================
+   5. CONTACT INFORMATION
+========================================== */
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+
+    padding: var(--spacing-8);
+
+    background-color: var(--primary-color);
+    color: var(--text-inverse);
+
+    border-radius: var(--radius-xl);
+}
+
+.contact-info h2 {
+    font-size: var(--font-size-2xl);
+    color: var(--text-inverse);
+
+    margin-bottom: var(--spacing-3);
+}
+
+.contact-info-description {
+    color: var(--primary-light);
+
+    font-size: var(--font-size-sm);
+}
+
+.contact-details {
+    display: flex;
+    flex-direction: column;
+
+    gap: var(--spacing-8);
+
+    margin: var(--spacing-10) 0;
+}
+
+
+/* ==========================================
+   6. CONTACT ITEMS
+========================================== */
+
+.contact-item {
+    display: flex;
+
+    align-items: center;
+
+    gap: var(--spacing-4);
+}
+
+.contact-icon {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 48px;
+    height: 48px;
+
+    flex-shrink: 0;
+
+    background-color: var(--primary-hover);
+
+    color: var(--text-inverse);
+
+    border-radius: var(--radius-lg);
+}
+
+.contact-item h3 {
+    color: var(--text-inverse);
+
+    font-size: var(--font-size-base);
+    font-weight: var(--font-semibold);
+
+    margin-bottom: var(--spacing-1);
+}
+
+.contact-item p,
+.contact-item a {
+    color: var(--primary-light);
+
+    font-size: var(--font-size-sm);
+
+    overflow-wrap: anywhere;
+}
+
+.contact-item a:hover {
+    color: var(--white-color);
+    text-decoration: underline;
+}
+
+
+/* ==========================================
+   7. WORKING HOURS
+========================================== */
+
+.working-hours {
+    margin-top: auto;
+
+    padding-top: var(--spacing-6);
+
+    border-top: 1px solid var(--primary-light);
+}
+
+.working-hours h3 {
+    color: var(--text-inverse);
+
+    font-size: var(--font-size-base);
+    font-weight: var(--font-semibold);
+
+    margin-bottom: var(--spacing-2);
+}
+
+.working-hours p {
+    color: var(--primary-light);
+
+    font-size: var(--font-size-sm);
+}
+
+
+/* ==========================================
+   8. CONTACT FORM CARD
+========================================== */
+
+.contact-form-card {
+    min-width: 0;
+
+    padding: var(--spacing-8);
+
+    background-color: var(--surface-color);
+
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-xl);
+
+    box-shadow: var(--shadow-sm);
+}
+
+.form-heading {
+    margin-bottom: var(--spacing-8);
+}
+
+.form-heading h2 {
+    font-size: var(--font-size-2xl);
+
+    margin-bottom: var(--spacing-2);
+}
+
+.form-heading p {
+    font-size: var(--font-size-sm);
+
+    color: var(--text-secondary);
+}
+
+
+/* ==========================================
+   9. CONTACT FORM
+========================================== */
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+
+    gap: var(--spacing-5);
+}
+
+.form-row {
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: var(--spacing-4);
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+
+    gap: var(--spacing-2);
+
+    min-width: 0;
+}
+
+.form-group label {
+    color: var(--text-primary);
+
+    font-size: var(--font-size-label);
+    font-weight: var(--font-semibold);
+}
+
+
+/* ==========================================
+   10. INPUTS, SELECT AND TEXTAREA
+========================================== */
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+
+    padding: var(--spacing-3) var(--spacing-4);
+
+    background-color: var(--gray-50);
+
+    color: var(--text-primary);
+
+    font-size: var(--font-size-input);
+    font-weight: var(--font-normal);
+
+    line-height: var(--line-height-normal);
+
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+
+    transition:
+        border-color var(--transition-fast),
+        box-shadow var(--transition-fast);
+}
+
+.form-group input,
+.form-group select {
+    min-height: 48px;
+}
+
+.form-group textarea {
+    min-height: 120px;
+
+    resize: vertical;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: var(--text-muted);
+}
+
+.form-group input:hover,
+.form-group select:hover,
+.form-group textarea:hover {
+    border-color: var(--border-dark);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+
+    border-color: var(--primary-color);
+
+    box-shadow: 0 0 0 3px var(--primary-light);
+}
+
+
+/* ==========================================
+   11. SUBMIT BUTTON
+========================================== */
+
+.submit-button {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: var(--spacing-3);
+
+    width: 100%;
+    min-height: 48px;
+
+    padding: var(--spacing-3) var(--spacing-6);
+
+    background-color: var(--primary-color);
+    color: var(--text-inverse);
+
+    font-size: var(--font-size-button);
+    font-weight: var(--font-semibold);
+
+    border: none;
+    border-radius: var(--radius-md);
+
+    cursor: pointer;
+
+    transition: background-color var(--transition-fast);
+}
+
+.submit-button:hover {
+    background-color: var(--primary-hover);
+}
+
+.submit-button:active {
+    background-color: var(--primary-dark);
+}
+
+.submit-button svg {
+    transition: transform var(--transition-normal);
+}
+
+.submit-button:hover svg {
+    transform: translateX(4px);
+}
+
+
+/* ==========================================
+   12. RESPONSIVE - TABLET
+========================================== */
+
+@media (max-width: 1024px) {
+
+    .contact-section {
+        padding: var(--spacing-12) 0;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr 1.4fr;
+
+        gap: var(--spacing-5);
+    }
+
+    .contact-info,
+    .contact-form-card {
+        padding: var(--spacing-6);
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* ==========================================
+   13. RESPONSIVE - MOBILE
+========================================== */
+
+@media (width < 750px) {
+
+    .contact-section {
+        padding: var(--spacing-10) 0;
+    }
+
+    .contact-heading {
+        margin-bottom: var(--spacing-8);
+    }
+
+    .contact-heading p {
+        font-size: var(--font-size-base);
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+
+        gap: var(--spacing-6);
+    }
+
+    .contact-info,
+    .contact-form-card {
+        padding: var(--spacing-6);
+    }
+
+    .contact-info h2,
+    .form-heading h2 {
+        font-size: var(--heading-h3);
+    }
+
+    .contact-details {
+        margin: var(--spacing-8) 0;
+
+        gap: var(--spacing-6);
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .form-heading {
+        margin-bottom: var(--spacing-6);
+    }
+
+}

@@ -1,0 +1,401 @@
+
+/* ==========================================
+   IMPORT GLOBAL DESIGN SYSTEM
+========================================== */
+
+@import url("./general.css");
+
+
+/* ==========================================
+   1. HEADER
+========================================== */
+
+.header {
+    width: 100%;
+    background-color: var(--background-color);
+    border-bottom: 1px solid var(--border-light);
+}
+
+.navbar-container {
+    width: 100%;
+    max-width: var(--container-width);
+    min-height: var(--navbar-height);
+
+    margin: 0 auto;
+    padding: 0 var(--container-padding);
+
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-10);
+}
+
+
+/* ==========================================
+   2. LOGO
+========================================== */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-2);
+
+    color: var(--primary-color);
+
+    font-size: var(--font-size-logo);
+    font-weight: var(--font-bold);
+
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.logo-icon {
+    width: 36px;
+    height: 36px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--primary-color);
+    color: var(--text-inverse);
+
+    border-radius: var(--radius-lg);
+}
+
+
+/* ==========================================
+   3. NAVIGATION
+========================================== */
+
+.navigation {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    flex: 1;
+    gap: var(--spacing-4);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-6);
+}
+
+.nav-links li a {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-2);
+
+    color: var(--text-primary);
+
+    font-size: var(--font-size-navigation);
+    font-weight: var(--font-medium);
+    line-height: var(--line-height-normal);
+
+    white-space: nowrap;
+
+    transition: color var(--transition-fast);
+}
+
+.nav-links li a:hover {
+    color: var(--primary-color);
+}
+
+
+/* ==========================================
+   4. DROPDOWN ARROW
+========================================== */
+
+.arrow {
+    width: 7px;
+    height: 7px;
+
+    border-right: 1.5px solid currentColor;
+    border-bottom: 1.5px solid currentColor;
+
+    transform: rotate(45deg);
+    margin-top: -4px;
+}
+
+
+/* ==========================================
+   5. AUTHENTICATION ACTIONS
+========================================== */
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-5);
+}
+
+
+/* Login Button */
+
+.login-button {
+    color: var(--text-primary);
+
+    font-size: var(--font-size-navigation);
+    font-weight: var(--font-semibold);
+
+    white-space: nowrap;
+
+    transition: color var(--transition-fast);
+}
+
+.login-button:hover {
+    color: var(--primary-color);
+}
+
+
+/* Register Button */
+
+.register-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 44px;
+    padding: 0 var(--spacing-4);
+
+    background-color: var(--primary-color);
+    color: var(--text-inverse);
+
+    font-size: var(--font-size-button);
+    font-weight: var(--font-semibold);
+    line-height: var(--line-height-normal);
+
+    border-radius: var(--radius-lg);
+
+    white-space: nowrap;
+
+    transition: background-color var(--transition-fast);
+}
+
+.register-button:hover {
+    background-color: var(--primary-hover);
+}
+
+.register-button:active {
+    background-color: var(--primary-dark);
+}
+
+
+/* ==========================================
+   6. HAMBURGER MENU
+========================================== */
+
+.menu-button {
+    display: none;
+
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 5px;
+
+    width: 40px;
+    height: 40px;
+
+    background-color: transparent;
+    border: none;
+
+    cursor: pointer;
+}
+
+.menu-button span {
+    display: block;
+
+    width: 25px;
+    height: 2px;
+
+    background-color: var(--primary-color);
+    border-radius: var(--radius-full);
+
+    transition:
+        transform var(--transition-normal),
+        opacity var(--transition-normal);
+}
+
+
+/* Hamburger - First Line */
+
+.menu-button.active span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+}
+
+
+/* Hamburger - Second Line */
+
+.menu-button.active span:nth-child(2) {
+    opacity: 0;
+}
+
+
+/* Hamburger - Third Line */
+
+.menu-button.active span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+}
+
+
+/* ==========================================
+   7. RESPONSIVE - TABLET
+========================================== */
+
+@media (max-width: 1000px) {
+
+    .navbar-container {
+        gap: var(--spacing-5);
+        padding: 0 var(--spacing-4);
+    }
+
+    .logo {
+        font-size: var(--font-size-base);
+    }
+
+    .nav-links {
+        gap: var(--spacing-3);
+    }
+
+    .nav-links li a {
+        font-size: var(--font-size-sm);
+        gap: var(--spacing-1);
+    }
+
+    .nav-actions {
+        gap: var(--spacing-3);
+    }
+
+    .login-button {
+        font-size: var(--font-size-sm);
+    }
+
+    .register-button {
+        font-size: var(--font-size-sm);
+        padding: 0 var(--spacing-3);
+    }
+
+}
+
+
+/* ==========================================
+   8. RESPONSIVE - MOBILE
+   Screen width below 750px
+========================================== */
+
+@media (width < 750px) {
+
+    /* Navbar Container */
+
+    .navbar-container {
+        position: relative;
+
+        justify-content: space-between;
+        gap: var(--spacing-0);
+
+        padding: 0 var(--container-padding);
+    }
+
+
+    /* Logo */
+
+    .logo {
+        font-size: var(--font-size-logo);
+    }
+
+
+    /* Show Hamburger Menu */
+
+    .menu-button {
+        display: flex;
+    }
+
+
+    /* Hide Navigation */
+
+    .navigation {
+        display: none;
+        position: absolute;
+
+        top: 100%;
+        left: 0;
+        right: 0;
+
+        flex-direction: column;
+        align-items: stretch;
+
+        gap: var(--spacing-6);
+        padding: var(--spacing-6);
+
+        background-color: var(--background-color);
+
+        border-top: 1px solid var(--border-color);
+
+        box-shadow: var(--shadow-md);
+
+        z-index: 100;
+    }
+
+
+    /* Show Navigation */
+
+    .navigation.active {
+        display: flex;
+    }
+
+
+    /* Navigation Links */
+
+    .nav-links {
+        flex-direction: column;
+        align-items: flex-start;
+
+        gap: var(--spacing-6);
+    }
+
+    .nav-links li {
+        width: 100%;
+    }
+
+    .nav-links li a {
+        width: 100%;
+
+        justify-content: space-between;
+
+        font-size: var(--font-size-base);
+    }
+
+
+    /* Authentication Actions */
+
+    .nav-actions {
+        flex-direction: column;
+        align-items: stretch;
+
+        gap: var(--spacing-4);
+        padding-top: var(--spacing-5);
+
+        border-top: 1px solid var(--border-color);
+    }
+
+
+    /* Login Button */
+
+    .login-button {
+        text-align: center;
+
+        font-size: var(--font-size-base);
+        padding: var(--spacing-3);
+    }
+
+
+    /* Register Button */
+
+    .register-button {
+        width: 100%;
+
+        font-size: var(--font-size-button);
+    }
+
+}
